@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DEEVDEV — coder, designer, video editor</title>
-<meta name="description" content="DEEVDEV — coder, designer, video editor.">
+<title>DEEVDEV — web-dev &amp; ai</title>
+<meta name="description" content="DEEVDEV — web-dev. AI.">
 <meta name="theme-color" content="#020805">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
@@ -78,11 +78,11 @@ h2{font:800 clamp(34px,5vw,68px)/1.05 var(--d);letter-spacing:-.01em;text-shadow
 
 <div class="pg" id="p0">
  <div class="tw"><h1 class="t3d" id="t3d" aria-label="DEEVDEV"></h1></div>
- <p class="rl"><span style="--i:0">coder.</span><span style="--i:1">designer.</span><span style="--i:2">video editor</span></p>
+ <p class="rl"><span style="--i:0">web-dev.</span><span style="--i:1">ai</span></p>
  <div class="btns"><button class="btn pri" data-go="3" data-i="cta2"></button><button class="btn" data-go="2" data-i="cta1"></button></div>
 </div>
 <div class="pg" id="p1"><h2 data-i="aT"></h2><p class="sub" data-i="aP"></p>
- <div class="ls"><div><b>Coder</b><span data-i="a1"></span></div><div><b>Designer</b><span data-i="a2"></span></div><div><b>Video editor</b><span data-i="a3"></span></div></div></div>
+ <div class="ls"><div><b>Web-dev</b><span data-i="a1"></span></div><div><b>AI</b><span data-i="a2"></span></div></div></div>
 <div class="pg" id="p2"><h2 data-i="pT"></h2><p class="sub" data-i="pP"></p>
  <div class="ls" id="pl"><button data-p="0"><b data-i="pn1"></b><span data-i="pd1"></span></button><button data-p="1"><b data-i="pn2"></b><span data-i="pd2"></span></button><button data-p="2"><b data-i="pn3"></b><span data-i="pd3"></span></button></div></div>
 <div class="pg" id="p3"><h2 data-i="cT"></h2><p class="sub" data-i="cP"></p><button class="mail" id="mail">hello@deevdev.com</button>
@@ -95,8 +95,8 @@ h2{font:800 clamp(34px,5vw,68px)/1.05 var(--d);letter-spacing:-.01em;text-shadow
 <script>
 (()=>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const T={uk:{nHome:'Home',nAbout:'About me',nProj:'Projects',nCont:'Contact',cta1:'Переглянути проєкти',cta2:'Зв\'язатися',aT:'Про мене',aP:'Я DEEVDEV. Пишу код, малюю інтерфейси й монтую відео. Люблю, коли все це складається в одну історію.',a1:'Сайти, ігри, боти й застосунки.',a2:'Інтерфейси, постери, айдентика.',a3:'Монтаж, ритм, звук і колір.',pT:'Проєкти',pP:'Наведи на проєкт, щоб підсвітити його екран.',pn1:'Назва проєкту 01',pn2:'Назва проєкту 02',pn3:'Назва проєкту 03',pd1:'Код',pd2:'Дизайн',pd3:'Відео',cT:'Зв\'язатися',cP:'Напиши мені, і я відповім, щойно побачу.',cp:'Пошту скопійовано'},
-en:{nHome:'Home',nAbout:'About me',nProj:'Projects',nCont:'Contact',cta1:'View projects',cta2:'Contact me',aT:'About me',aP:'I\'m DEEVDEV. I write code, draw interfaces and cut videos. I love it when all of it becomes one story.',a1:'Websites, games, bots and apps.',a2:'Interfaces, posters, identity.',a3:'Editing, rhythm, sound and colour.',pT:'Projects',pP:'Hover a project to light up its screen.',pn1:'Project name 01',pn2:'Project name 02',pn3:'Project name 03',pd1:'Code',pd2:'Design',pd3:'Video',cT:'Contact',cP:'Write to me and I\'ll reply as soon as I see it.',cp:'Email copied'}};
+const T={uk:{nHome:'Home',nAbout:'About me',nProj:'Projects',nCont:'Contact',cta1:'Переглянути проєкти',cta2:'Зв\'язатися',aT:'Про мене',aP:'Я DEEVDEV. Роблю сайти від ідеї до готової сторінки й підключаю до них AI.',a1:'Верстка, інтерактивність, анімації та 3D у браузері, а також інтерфейси, які зручні й гарні водночас.',a2:'AI у продукті: чат-боти, генерація, автоматизація.',pT:'Проєкти',pP:'Наведи на проєкт, щоб підсвітити його екран.',pn1:'Назва проєкту 01',pn2:'Назва проєкту 02',pn3:'Назва проєкту 03',pd1:'Web-dev',pd2:'Web-dev',pd3:'AI',cT:'Зв\'язатися',cP:'Напиши мені, і я відповім, щойно побачу.',cp:'Пошту скопійовано'},
+en:{nHome:'Home',nAbout:'About me',nProj:'Projects',nCont:'Contact',cta1:'View projects',cta2:'Contact me',aT:'About me',aP:'I\'m DEEVDEV. I build sites from idea to finished page and add AI to them.',a1:'Markup, interactivity, animation and 3D in the browser, plus interfaces that are both easy to use and good-looking.',a2:'AI in the product: chatbots, generation, automation.',pT:'Projects',pP:'Hover a project to light up its screen.',pn1:'Project name 01',pn2:'Project name 02',pn3:'Project name 03',pd1:'Web-dev',pd2:'Web-dev',pd3:'AI',cT:'Contact',cP:'Write to me and I\'ll reply as soon as I see it.',cp:'Email copied'}};
 let lang;try{lang=localStorage.getItem('dd3-lang')}catch(e){}if(!T[lang])lang=(navigator.language||'uk').toLowerCase().startsWith('uk')?'uk':'en';
 function apply(l){lang=l;document.documentElement.lang=l;$$('[data-i]').forEach(e=>e.textContent=T[l][e.dataset.i]);$('#lang').dataset.l=l;$('#lc').textContent=l==='uk'?'UA':'EN';try{localStorage.setItem('dd3-lang',l)}catch(e){}}
 $('#lang').onclick=()=>apply(lang==='uk'?'en':'uk');apply(lang);
