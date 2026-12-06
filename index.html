@@ -56,7 +56,7 @@ h2{font:800 clamp(34px,5vw,68px)/1.05 var(--d);letter-spacing:-.01em;text-shadow
 #toast{position:fixed;left:50%;bottom:24px;translate:-50% 150%;z-index:60;padding:12px 22px;border-radius:12px;background:var(--g);color:#02100a;font-weight:700;box-shadow:var(--sh);transition:translate .5s cubic-bezier(.16,1,.3,1)}#toast.on{translate:-50% 0}
 
 @media(max-width:860px){
- nav{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);z-index:30;background:rgba(4,16,10,.88);border:1px solid var(--ln);border-radius:999px;box-shadow:var(--sh)}nav button{padding:9px 12px;font-size:13px}
+ nav{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);z-index:30;background:rgba(4,16,10,.88);border:1px solid var(--ln);border-radius:999px;box-shadow:var(--sh)}nav button{padding:9px 10px;font-size:12px}
  .pg,#p0{left:6vw;right:6vw;width:auto;top:auto;bottom:90px;transform:translateY(20px)}.pg.on{transform:none}
  .scrim{background:linear-gradient(0deg,rgba(2,8,5,.85),transparent 65%)}#hud{display:none}
  h2{font-size:clamp(30px,8vw,44px)}.sub{font-size:15px}
@@ -69,7 +69,7 @@ h2{font:800 clamp(34px,5vw,68px)/1.05 var(--d);letter-spacing:-.01em;text-shadow
 
 <header>
  <a class="logo pill" href="#" data-go="0">DEEVDEV</a>
- <nav class="pill" id="nav" aria-label="Menu"><button data-go="0" data-i="nHome"></button><button data-go="1" data-i="nAbout"></button><button data-go="2" data-i="nProj"></button><button data-go="3" data-i="nCont"></button></nav>
+ <nav class="pill" id="nav" aria-label="Menu"><button data-go="0" data-i="nHome"></button><button data-go="1" data-i="nAbout"></button><button data-go="2" data-i="nProj"></button><button data-go="3" data-i="nFig"></button><button data-go="4" data-i="nCont"></button></nav>
  <button id="lang" class="pill" data-l="uk" aria-label="Language">
   <svg class="f-uk" viewBox="0 0 24 16"><rect width="24" height="8" fill="#0057b7"/><rect y="8" width="24" height="8" fill="#ffd700"/></svg>
   <svg class="f-en" viewBox="0 0 60 40"><clipPath id="cp"><rect width="60" height="40"/></clipPath><g clip-path="url(#cp)"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="13"/><path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="8"/></g></svg>
@@ -79,24 +79,30 @@ h2{font:800 clamp(34px,5vw,68px)/1.05 var(--d);letter-spacing:-.01em;text-shadow
 <div class="pg" id="p0">
  <div class="tw"><h1 class="t3d" id="t3d" aria-label="DEEVDEV"></h1></div>
  <p class="rl"><span style="--i:0">web-dev.</span><span style="--i:1">ai</span></p>
- <div class="btns"><button class="btn pri" data-go="3" data-i="cta2"></button><button class="btn" data-go="2" data-i="cta1"></button></div>
+ <div class="btns"><button class="btn pri" data-go="4" data-i="cta2"></button><button class="btn" data-go="2" data-i="cta1"></button></div>
 </div>
 <div class="pg" id="p1"><h2 data-i="aT"></h2><p class="sub" data-i="aP"></p>
  <div class="ls"><div><b>Web-dev</b><span data-i="a1"></span></div><div><b>AI</b><span data-i="a2"></span></div></div></div>
 <div class="pg" id="p2"><h2 data-i="pT"></h2><p class="sub" data-i="pP"></p>
  <div class="ls" id="pl"><button data-p="0"><b data-i="pn1"></b><span data-i="pd1"></span></button><button data-p="1"><b data-i="pn2"></b><span data-i="pd2"></span></button><button data-p="2"><b data-i="pn3"></b><span data-i="pd3"></span></button></div></div>
-<div class="pg" id="p3"><h2 data-i="cT"></h2><p class="sub" data-i="cP"></p><button class="mail" id="mail">hello@deevdev.com</button>
+<div class="pg" id="p3"><h2 data-i="fT"></h2><p class="sub" data-i="fP"></p>
+ <div class="ls">
+  <a href="#" target="_blank" rel="noopener"><b data-i="fn1"></b><span data-i="fd1"></span></a>
+  <a href="#" target="_blank" rel="noopener"><b data-i="fn2"></b><span data-i="fd2"></span></a>
+  <a href="#" target="_blank" rel="noopener"><b data-i="fn3"></b><span data-i="fd3"></span></a>
+ </div></div>
+<div class="pg" id="p4"><h2 data-i="cT"></h2><p class="sub" data-i="cP"></p><button class="mail" id="mail">hello@deevdev.com</button>
  <div class="soc"><a href="#" target="_blank" rel="noopener">Telegram</a><a href="#" target="_blank" rel="noopener">GitHub</a><a href="#" target="_blank" rel="noopener">YouTube</a><a href="#" target="_blank" rel="noopener">Instagram</a></div></div>
 
-<div id="hud" aria-hidden="true"><span><b id="hn">01</b> / 04</span><span id="hw">WARP</span></div>
+<div id="hud" aria-hidden="true"><span><b id="hn">01</b> / 05</span><span id="hw">WARP</span></div>
 <div id="toast" role="status"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const T={uk:{nHome:'Home',nAbout:'About me',nProj:'Projects',nCont:'Contact',cta1:'Переглянути проєкти',cta2:'Зв\'язатися',aT:'Про мене',aP:'Я DEEVDEV. Роблю сайти від ідеї до готової сторінки й підключаю до них AI.',a1:'Верстка, інтерактивність, анімації та 3D у браузері, а також інтерфейси, які зручні й гарні водночас.',a2:'AI у продукті: чат-боти, генерація, автоматизація.',pT:'Проєкти',pP:'Наведи на проєкт, щоб підсвітити його екран.',pn1:'Назва проєкту 01',pn2:'Назва проєкту 02',pn3:'Назва проєкту 03',pd1:'Web-dev',pd2:'Web-dev',pd3:'AI',cT:'Зв\'язатися',cP:'Напиши мені, і я відповім, щойно побачу.',cp:'Пошту скопійовано'},
-en:{nHome:'Home',nAbout:'About me',nProj:'Projects',nCont:'Contact',cta1:'View projects',cta2:'Contact me',aT:'About me',aP:'I\'m DEEVDEV. I build sites from idea to finished page and add AI to them.',a1:'Markup, interactivity, animation and 3D in the browser, plus interfaces that are both easy to use and good-looking.',a2:'AI in the product: chatbots, generation, automation.',pT:'Projects',pP:'Hover a project to light up its screen.',pn1:'Project name 01',pn2:'Project name 02',pn3:'Project name 03',pd1:'Web-dev',pd2:'Web-dev',pd3:'AI',cT:'Contact',cP:'Write to me and I\'ll reply as soon as I see it.',cp:'Email copied'}};
+const T={uk:{nHome:'Home',nAbout:'About me',nProj:'Projects',nFig:'Figma',nCont:'Contact',cta1:'Переглянути проєкти',cta2:'Зв\'язатися',aT:'Про мене',aP:'Я DEEVDEV. Роблю сайти від ідеї до готової сторінки й підключаю до них AI.',a1:'Верстка, інтерактивність, анімації та 3D у браузері, а також інтерфейси, які зручні й гарні водночас.',a2:'AI у продукті: чат-боти, генерація, автоматизація.',pT:'Проєкти',pP:'Наведи на проєкт, щоб підсвітити його екран.',pn1:'Назва проєкту 01',pn2:'Назва проєкту 02',pn3:'Назва проєкту 03',pd1:'Web-dev',pd2:'Web-dev',pd3:'AI',fT:'Figma плагіни',fP:'Плагіни, які пришвидшують роботу дизайнерів і верстальників.',fn1:'Назва плагіна 01',fd1:'Опис плагіна',fn2:'Назва плагіна 02',fd2:'Опис плагіна',fn3:'Назва плагіна 03',fd3:'Опис плагіна',cT:'Зв\'язатися',cP:'Напиши мені, і я відповім, щойно побачу.',cp:'Пошту скопійовано'},
+en:{nHome:'Home',nAbout:'About me',nProj:'Projects',nFig:'Figma',nCont:'Contact',cta1:'View projects',cta2:'Contact me',aT:'About me',aP:'I\'m DEEVDEV. I build sites from idea to finished page and add AI to them.',a1:'Markup, interactivity, animation and 3D in the browser, plus interfaces that are both easy to use and good-looking.',a2:'AI in the product: chatbots, generation, automation.',pT:'Projects',pP:'Hover a project to light up its screen.',pn1:'Project name 01',pn2:'Project name 02',pn3:'Project name 03',pd1:'Web-dev',pd2:'Web-dev',pd3:'AI',fT:'Figma plugins',fP:'Plugins that speed up the work of designers and front-end devs.',fn1:'Plugin name 01',fd1:'Plugin description',fn2:'Plugin name 02',fd2:'Plugin description',fn3:'Plugin name 03',fd3:'Plugin description',cT:'Contact',cP:'Write to me and I\'ll reply as soon as I see it.',cp:'Email copied'}};
 let lang;try{lang=localStorage.getItem('dd3-lang')}catch(e){}if(!T[lang])lang=(navigator.language||'uk').toLowerCase().startsWith('uk')?'uk':'en';
 function apply(l){lang=l;document.documentElement.lang=l;$$('[data-i]').forEach(e=>e.textContent=T[l][e.dataset.i]);$('#lang').dataset.l=l;$('#lc').textContent=l==='uk'?'UA':'EN';try{localStorage.setItem('dd3-lang',l)}catch(e){}}
 $('#lang').onclick=()=>apply(lang==='uk'?'en':'uk');apply(lang);
@@ -105,13 +111,13 @@ const t3=$('#t3d'),EX=10;t3.innerHTML=Array.from({length:EX},(_,k)=>`<span class
 const par={x:0,y:0,tx:0,ty:0};addEventListener('pointermove',e=>{par.tx=e.clientX/innerWidth-.5;par.ty=e.clientY/innerHeight-.5;t3.style.setProperty('--ry',par.tx*22+'deg');t3.style.setProperty('--rx',-par.ty*16+'deg')});
 
 /* ===== СТАН І НАВІГАЦІЯ ===== */
-const SP=40,pages=$$('.pg'),navB=$$('#nav button');let n=0,nc=-.75,ft=null,focus=-1,gl=null;
+const N=5,SP=40,pages=$$('.pg'),navB=$$('#nav button');let n=0,nc=-.75,ft=null,focus=-1,gl=null;
 function setOn(i){pages.forEach((p,k)=>p.classList.toggle('on',k===i));if(i>=0)$('#hn').textContent='0'+(i+1)}
 function navOn(i){navB.forEach((b,k)=>b.classList.toggle('on',k===i))}
-function go(t){if(ft)return;const steps=(t-n%4+4)%4;if(!steps)return;if(!gl){n+=steps;nc=n;setOn(n%4);navOn(n%4);return}
+function go(t){if(ft)return;const steps=(t-n%N+N)%N;if(!steps)return;if(!gl){n+=steps;nc=n;setOn(n%N);navOn(n%N);return}
  ft={a:nc,b:n+steps,t0:performance.now(),d:(RM?10:1500+560*steps),t};setOn(-1);navOn(t);$('#hw').classList.add('on')}
 $$('[data-go]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();go(+b.dataset.go)}));
-addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','PageDown'].includes(e.key))go((n%4+1)%4)});
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','PageDown'].includes(e.key))go((n%N+1)%N)});
 $$('#pl button').forEach(b=>{const f=()=>focus=+b.dataset.p,u=()=>focus=-1;b.addEventListener('pointerenter',f);b.addEventListener('focus',f);b.addEventListener('pointerleave',u);b.addEventListener('blur',u)});
 $('#mail').onclick=()=>{try{navigator.clipboard.writeText('hello@deevdev.com')}catch(e){}const t=$('#toast');t.textContent=T[lang].cp;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)};
 
@@ -152,7 +158,7 @@ function init(){
  const GE=[()=>new THREE.IcosahedronGeometry(.8,0),()=>new THREE.OctahedronGeometry(.9),()=>new THREE.DodecahedronGeometry(.75),()=>new THREE.TetrahedronGeometry(1),()=>new THREE.TorusKnotGeometry(.5,.15,64,8)],shards=[];
  for(let s=0;s<14;s++){const ge=GE[s%5](),g=new THREE.Group();g.add(new THREE.Mesh(ge,holo(G)),edges(ge,G,.8));scn.add(g);shards.push(g)}
  // станції
- const st=[0,1,2,3].map(()=>{const g=new THREE.Group(),i=new THREE.Group();g.add(i);scn.add(g);return{g,i}});
+ const st=[0,1,2,3,4].map(()=>{const g=new THREE.Group(),i=new THREE.Group();g.add(i);scn.add(g);return{g,i}});
  // 0: гіроскоп
  const gA=[[2.6,G],[2,LM],[1.4,G]].map(([r,c])=>{const g=new THREE.Group();g.add(ring(r,.05,0,c));st[0].i.add(g);return g}),core=new THREE.IcosahedronGeometry(.85,1);
  st[0].i.add(new THREE.Mesh(core,holo(G,1.4)),edges(core,LM,.9));const oc=[];for(let i=0;i<8;i++){const b=edges(new THREE.BoxGeometry(.28,.28,.28),LM,.9);st[0].i.add(b);oc.push(b)}
@@ -165,9 +171,14 @@ function init(){
  // 2: екрани проєктів
  const sc=[],mk=i=>{const c=document.createElement('canvas');c.width=512;c.height=320;const g=c.getContext('2d'),gr=g.createLinearGradient(0,0,512,320);gr.addColorStop(0,['#0b3d2a','#0c2a30','#1a3a14'][i]);gr.addColorStop(1,'#39ff88');g.fillStyle=gr;g.fillRect(0,0,512,320);g.fillStyle='rgba(0,0,0,.25)';for(let y=0;y<320;y+=4)g.fillRect(0,y,512,1);g.fillStyle='#eafff2';g.font='800 44px Unbounded,sans-serif';g.textAlign='center';g.fillText('PROJECT 0'+(i+1),256,172);return new THREE.CanvasTexture(c)};
  [[-1.4,1.7,-.6,.45],[.3,0,.3,.15],[-1.4,-1.7,-.6,.45]].forEach(([x,y,z,ry],i)=>{const g=new THREE.Group(),m=new THREE.MeshBasicMaterial({map:mk(i)});g.add(new THREE.Mesh(new THREE.PlaneGeometry(2.8,1.75),m),edges(new THREE.BoxGeometry(2.8,1.75,.1),LM,.95),new THREE.Mesh(new THREE.PlaneGeometry(3.2,2.1),bm(G,.1)));g.position.set(x,y,z);g.rotation.y=ry;g.userData={y,ph:i*1.7};st[2].i.add(g);sc.push(g);new THREE.TextureLoader().load(`projects/img${i+1}.png`,t=>{m.map=t;m.needsUpdate=true},undefined,()=>{})});
- // 3: вузол і пульси
- const kg=new THREE.TorusKnotGeometry(1.15,.32,160,14,2,3);st[3].i.add(new THREE.Mesh(kg,holo(G,1.2)));
- const pu=[0,1,2].map(()=>{const g=ring(1,.03,0,LM);st[3].i.add(g);return g}),os=[];for(let i=0;i<5;i++){const g=GE[1]();const m=new THREE.Group();m.add(new THREE.Mesh(g,holo(LM)),edges(g,LM));m.scale.setScalar(.35);st[3].i.add(m);os.push(m)}
+ // 3: Figma plugins
+ const fg=new THREE.Group();st[3].i.add(fg);
+ const fS=new THREE.BoxGeometry(1,1,.35),fC=new THREE.CylinderGeometry(.5,.5,.35,32);fC.rotateX(Math.PI/2);
+ [[-.5,1,fS],[.5,1,fS],[-.5,0,fS],[.5,0,fC],[-.5,-1,fS]].forEach(([x,y,g],i)=>{const c=i%2?LM:G,m=new THREE.Group();m.add(new THREE.Mesh(g,holo(c,1.2)),edges(g,c,.95));m.position.set(x,y,0);fg.add(m)});
+ const fo=[];for(let i=0;i<6;i++){const m=edges(new THREE.BoxGeometry(.3,.3,.3),LM,.9);st[3].i.add(m);fo.push(m)}
+ // 4: вузол і пульси
+ const kg=new THREE.TorusKnotGeometry(1.15,.32,160,14,2,3);st[4].i.add(new THREE.Mesh(kg,holo(G,1.2)));
+ const pu=[0,1,2].map(()=>{const g=ring(1,.03,0,LM);st[4].i.add(g);return g}),os=[];for(let i=0;i<5;i++){const g=GE[1]();const m=new THREE.Group();m.add(new THREE.Mesh(g,holo(LM)),edges(g,LM));m.scale.setScalar(.35);st[4].i.add(m);os.push(m)}
 
  const clk=new THREE.Clock();let camZ=0,lastZ=null,speed=0,fov=55;
  const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,mat4=new THREE.Matrix4();
@@ -185,10 +196,12 @@ function init(){
   // смуги
   sm.opacity=Math.min(.9,speed*2);streak.visible=speed>.03;if(streak.visible)for(let i=0;i<SN;i++){const d=sd[i],zr=((d.z+camZ)%100+100)%100;du.position.set(d.x,d.y,camZ-zr);du.scale.set(1,1,1+speed*22);du.updateMatrix();streak.setMatrixAt(i,du.matrix)}streak.instanceMatrix.needsUpdate=true;
   // станції
-  const mob=innerWidth<860;st.forEach((s,i)=>{const m=i+4*Math.ceil((nc-.35-i)/4);s.g.position.z=-m*SP;s.i.position.set(mob?0:3.7,mob?2.5:0,0);s.i.scale.setScalar(mob?.6:1)});
+  const mob=innerWidth<860;st.forEach((s,i)=>{const m=i+N*Math.ceil((nc-.35-i)/N);s.g.position.z=-m*SP;s.i.position.set(mob?0:3.7,mob?2.5:0,0);s.i.scale.setScalar(mob?.6:1)});
   gA[0].rotation.set(t*.6,.5,0);gA[1].rotation.set(.3,t*.8,0);gA[2].rotation.set(.8,.2,t);oc.forEach((b,i)=>{const a=t*.5+i*TAU/8;b.position.set(Math.cos(a)*3.1,Math.sin(t+i)*.8,Math.sin(a)*3.1);b.rotation.set(t,t*.7,0)});
   hx.rotation.y=t*.45;sc.forEach((g,i)=>{const f=focus===i?1.14:1,s=g.scale.x+(f-g.scale.x)*.12;g.scale.setScalar(s);g.position.y=g.userData.y+Math.sin(t*.8+g.userData.ph)*.12;g.children[1].material.opacity=focus===i?1:.7});
-  st[3].i.children[0].rotation.set(t*.4,t*.6,0);pu.forEach((g,i)=>{const k=(t*.4+i/3)%1;g.scale.setScalar(1+k*4.5);g.userData.m[0].opacity=(1-k)*.9;g.userData.m[1].opacity=(1-k)*.12});os.forEach((m,i)=>{const a=t*.7+i*TAU/5;m.position.set(Math.cos(a)*2.6,Math.sin(t*.9+i)*.9,Math.sin(a)*2.6);m.rotation.set(t,t*.8,0)});
+  fg.rotation.y=Math.sin(t*.6)*.6;fg.rotation.x=Math.sin(t*.4)*.15;
+  fo.forEach((m,i)=>{const a=t*.6+i*TAU/6;m.position.set(Math.cos(a)*2.4,Math.sin(t+i)*1.2,Math.sin(a)*2.4);m.rotation.set(t,t*.8,0)});
+  st[4].i.children[0].rotation.set(t*.4,t*.6,0);pu.forEach((g,i)=>{const k=(t*.4+i/3)%1;g.scale.setScalar(1+k*4.5);g.userData.m[0].opacity=(1-k)*.9;g.userData.m[1].opacity=(1-k)*.12});os.forEach((m,i)=>{const a=t*.7+i*TAU/5;m.position.set(Math.cos(a)*2.6,Math.sin(t*.9+i)*.9,Math.sin(a)*2.6);m.rotation.set(t,t*.8,0)});
   R.render(scn,cam)})();
  return true;
 }
